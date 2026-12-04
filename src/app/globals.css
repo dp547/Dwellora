@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 240 10% 4%;
+    --foreground: 210 40% 98%;
+    --card: 240 8% 8%;
+    --card-foreground: 210 40% 98%;
+    --popover: 240 8% 9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 42 74% 60%;
+    --primary-foreground: 240 10% 5%;
+    --secondary: 240 7% 13%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 240 6% 14%;
+    --muted-foreground: 220 9% 64%;
+    --accent: 240 7% 16%;
+    --accent-foreground: 42 74% 65%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 240 6% 18%;
+    --input: 240 6% 18%;
+    --ring: 42 74% 60%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-gold-500/30 selection:text-gold-200;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+/* Custom subtle scrollbars for dark fintech surfaces */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272f;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f4a;
+}
