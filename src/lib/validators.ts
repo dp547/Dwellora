@@ -1,14 +1,18 @@
 import { z } from "zod";
 
 export const PILOT_LOCATIONS = [
-  "Bengaluru, Mumbai, Pune & more",
-  "Tambaram",
-  "Sholinganallur",
-  "OMR",
-  "Porur",
-  "Velachery",
-  "Medavakkam",
-  "Pallikaranai",
+  "Bengaluru",
+  "Mumbai",
+  "Pune",
+  "Hyderabad",
+  "Delhi NCR",
+  "Chennai",
+  "Kolkata",
+  "Ahmedabad",
+  "Kochi",
+  "Jaipur",
+  "Chandigarh",
+  "Coimbatore",
 ] as const;
 
 export const registerSchema = z.object({

@@ -30,7 +30,11 @@ export default function ExplorePropertiesPage() {
           const hay = `${p.title} ${p.location} ${p.locality} ${p.description}`.toLowerCase();
           if (!hay.includes(q)) return false;
         }
-        if (locality !== "all" && p.locality.toLowerCase() !== locality.toLowerCase()) {
+        if (
+          locality !== "all" &&
+          p.locality.toLowerCase() !== locality.toLowerCase() &&
+          !p.location.toLowerCase().includes(locality.toLowerCase())
+        ) {
           return false;
         }
         if (propertyType !== "all" && p.property_type !== propertyType) {
@@ -109,7 +113,7 @@ export default function ExplorePropertiesPage() {
               <Input
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder="Search project, OMR, Velachery..."
+                placeholder="Search project, city, or locality..."
                 className="pl-9"
               />
             </div>
@@ -117,9 +121,10 @@ export default function ExplorePropertiesPage() {
             <select
               value={locality}
               onChange={(e) => setLocality(e.target.value)}
+              aria-label="Filter by city"
               className="h-10 rounded-lg border border-white/15 bg-charcoal-850 px-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-gold-500/60"
             >
-              <option value="all">All Bengaluru, Mumbai, Pune & more Locations</option>
+              <option value="all">All India Cities</option>
               {PILOT_LOCATIONS.map((loc) => (
                 <option key={loc} value={loc}>
                   {loc}
