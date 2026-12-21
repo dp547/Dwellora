@@ -42,7 +42,7 @@ export function DwelloraLogo({
       </div>
       <div className="flex flex-col">
         <span className="text-base font-bold tracking-[0.14em] text-white">
-          NEST<span className="text-gold-400">MENT</span>
+          DWELL<span className="text-gold-400">ORA</span>
         </span>
         {showTagline && (
           <span className="text-[10px] font-medium tracking-wider text-zinc-400 uppercase">
