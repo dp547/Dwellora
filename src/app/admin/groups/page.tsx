@@ -2,13 +2,13 @@
 
 import { AppShell } from "@/components/layout/app-shell";
 import { AdminGuard, AdminSubNav } from "@/components/admin/admin-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { formatINRCompact } from "@/lib/currency";
 
 export default function AdminGroupsPage() {
-  const { state } = useNestment();
+  const { state } = useDwellora();
 
   return (
     <AppShell>

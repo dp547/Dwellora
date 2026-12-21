@@ -22,7 +22,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { DisclaimerBox } from "@/components/shared/disclaimer-box";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import {
   calculateAffordability,
   calculateOwnershipShares,
@@ -33,7 +33,7 @@ import { formatINR, formatINRCompact } from "@/lib/currency";
 const GOLD_PALETTE = ["#E5B84B", "#FDE047", "#CA8A04", "#9CA3AF", "#38BDF8"];
 
 export default function CalculatorPage() {
-  const { currentUser } = useNestment();
+  const { currentUser } = useDwellora();
   const [activeTab, setActiveTab] = useState<"affordability" | "ownership">(
     "affordability"
   );

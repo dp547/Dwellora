@@ -1,10 +1,10 @@
 "use client";
 
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { RotateCcw, FlaskConical } from "lucide-react";
 
 export function DemoModeBanner() {
-  const { isDemo, resetDemoData } = useNestment();
+  const { isDemo, resetDemoData } = useDwellora();
   if (!isDemo) return null;
 
   return (
@@ -14,7 +14,7 @@ export function DemoModeBanner() {
           <FlaskConical className="h-3.5 w-3.5 text-gold-400 shrink-0" />
           <span>
             <strong className="font-semibold text-gold-300">Demo Mode Active:</strong>{" "}
-            Running with Chennai pilot demonstration data (Supabase environment variables not configured). No real financial transactions or live property bookings occur.
+            Running with All-India Edition demonstration data (Supabase environment variables not configured). No real financial transactions or live property bookings occur.
           </span>
         </div>
         <button

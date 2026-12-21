@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { NestmentProvider } from "@/context/nestment-context";
+import { DwelloraProvider } from "@/context/dwellora-context";
 
 export function Providers({ children }: { children: React.ReactNode }) {
   const [queryClient] = useState(
@@ -19,7 +19,7 @@ export function Providers({ children }: { children: React.ReactNode }) {
 
   return (
     <QueryClientProvider client={queryClient}>
-      <NestmentProvider>{children}</NestmentProvider>
+      <DwelloraProvider>{children}</DwelloraProvider>
     </QueryClientProvider>
   );
 }

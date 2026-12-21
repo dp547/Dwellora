@@ -4,10 +4,10 @@ import Link from "next/link";
 import { AppShell } from "@/components/layout/app-shell";
 import { PropertyCard } from "@/components/properties/property-card";
 import { Button } from "@/components/ui/button";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 
 export default function SavedPropertiesPage() {
-  const { currentUser, state } = useNestment();
+  const { currentUser, state } = useDwellora();
   if (!currentUser) return <AppShell>{null}</AppShell>;
 
   const savedIds = state.savedPropertyIdsByUser[currentUser.user.id] ?? [];
@@ -26,7 +26,7 @@ export default function SavedPropertiesPage() {
             </h1>
           </div>
           <Button asChild variant="outline" size="sm">
-            <Link href="/explore-properties">Browse Chennai Properties</Link>
+            <Link href="/explore-properties">Browse Bengaluru, Mumbai, Pune & more Properties</Link>
           </Button>
         </div>
 

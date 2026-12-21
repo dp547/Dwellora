@@ -4,7 +4,7 @@ import { isDemoMode, isSupabaseConfigured } from "@/lib/supabase/config";
 export async function GET() {
   return NextResponse.json({
     status: "ok",
-    service: "NESTMENT API",
+    service: "DWELLORA API",
     mode: isDemoMode() ? "demo" : "supabase",
     supabaseConfigured: isSupabaseConfigured(),
     timestamp: new Date().toISOString(),

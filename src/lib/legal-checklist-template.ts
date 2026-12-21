@@ -11,7 +11,7 @@ export interface LegalChecklistTemplateItem {
 }
 
 export const LEGAL_READINESS_DISCLAIMER =
-  "Informational template only — NESTMENT does not provide legal advice or generate legally binding contracts. Always engage a qualified Indian property lawyer and verify documents with independent institutions before signing or transferring funds.";
+  "Informational template only — DWELLORA does not provide legal advice or generate legally binding contracts. Always engage a qualified Indian property lawyer and verify documents with independent institutions before signing or transferring funds.";
 
 export const LEGAL_CHECKLIST_ITEMS: LegalChecklistTemplateItem[] = [
   {
@@ -47,7 +47,7 @@ export const LEGAL_CHECKLIST_ITEMS: LegalChecklistTemplateItem[] = [
     title: "Property Title Verification",
     category: "Property Due Diligence",
     description:
-      "Have an independent Tamil Nadu property advocate review parent deeds, patta/chitta, and chain of title for 30+ years.",
+      "Have an independent India property advocate review parent deeds, patta/chitta, and chain of title for 30+ years.",
   },
   {
     item_key: "encumbrance_and_document_checks",
@@ -103,7 +103,7 @@ export const LEGAL_CHECKLIST_ITEMS: LegalChecklistTemplateItem[] = [
     title: "Dispute Resolution",
     category: "Registration & Exit",
     description:
-      "Include mediation and arbitration clauses seated in Chennai under the Arbitration and Conciliation Act, 1996.",
+      "Include mediation and arbitration clauses seated across India under the Arbitration and Conciliation Act, 1996.",
   },
   {
     item_key: "succession_and_inheritance",
@@ -117,7 +117,7 @@ export const LEGAL_CHECKLIST_ITEMS: LegalChecklistTemplateItem[] = [
     title: "Property Registration",
     category: "Registration & Exit",
     description:
-      "Execute and register the Sale Deed at the jurisdictional Sub-Registrar Office in Tamil Nadu with accurate co-owner names and shares.",
+      "Execute and register the Sale Deed at the jurisdictional Sub-Registrar Office in India with accurate co-owner names and shares.",
   },
 ];
 
@@ -126,7 +126,7 @@ export function generateChecklistDownloadText(
   completedKeys: Set<string>
 ): string {
   const lines = [
-    `NESTMENT - CO-BUYING LEGAL READINESS CHECKLIST`,
+    `DWELLORA - CO-BUYING LEGAL READINESS CHECKLIST`,
     `Group: ${groupName}`,
     `Generated: ${new Date().toISOString().slice(0, 10)}`,
     ``,

@@ -15,7 +15,7 @@ import type { PropertyListing } from "@/types/database";
 import { formatINRCompact, formatINR } from "@/lib/currency";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { cn } from "@/lib/utils";
 
 interface PropertyCardProps {
@@ -52,7 +52,7 @@ export function VerificationBadge({
 }
 
 export function PropertyCard({ property }: PropertyCardProps) {
-  const { currentUser, state, toggleSaveProperty } = useNestment();
+  const { currentUser, state, toggleSaveProperty } = useDwellora();
   const isSaved = currentUser
     ? (state.savedPropertyIdsByUser[currentUser.user.id] ?? []).includes(
         property.id

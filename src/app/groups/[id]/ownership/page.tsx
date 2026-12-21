@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Cell, Pie, PieChart, ResponsiveContainer, Tooltip } from "recharts";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -18,7 +18,7 @@ const COLORS = ["#E5B84B", "#FDE047", "#38BDF8", "#34D399", "#A78BFA"];
 
 export default function GroupOwnershipPage() {
   const params = useParams<{ id: string }>();
-  const { currentUser, state, saveOwnershipAllocations } = useNestment();
+  const { currentUser, state, saveOwnershipAllocations } = useDwellora();
   const group = state.groups.find((g) => g.id === params.id);
   const members = state.groupMembers.filter((m) => m.group_id === params.id);
   const isMember = members.some((m) => m.user_id === currentUser?.user.id);
@@ -97,7 +97,7 @@ export default function GroupOwnershipPage() {
         agreed_contribution_inr: p.agreedOwnershipContributionInr,
         calculated_percentage: p.calculatedPercentage,
         agreed_percentage: p.agreedPercentage,
-        notes: "Proposed allocation recorded inside NESTMENT.",
+        notes: "Proposed allocation recorded inside DWELLORA.",
       }))
     );
     setSavedFlag(true);

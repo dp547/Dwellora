@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { registerSchema } from "@/lib/validators";
 import type { z } from "zod";
 
@@ -20,7 +20,7 @@ type RegisterFormValues = z.infer<typeof registerSchema>;
 
 export default function RegisterPage() {
   const router = useRouter();
-  const { registerAccount } = useNestment();
+  const { registerAccount } = useDwellora();
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const {
@@ -30,7 +30,7 @@ export default function RegisterPage() {
   } = useForm<RegisterFormValues>({
     resolver: zodResolver(registerSchema),
     defaultValues: {
-      city: "Chennai",
+      city: "Bengaluru, Mumbai, Pune & more",
       employmentType: "salaried",
     },
   });
@@ -53,7 +53,7 @@ export default function RegisterPage() {
           <CardHeader className="space-y-1">
             <CardTitle className="text-2xl">Start Your Co-Buying Journey</CardTitle>
             <CardDescription>
-              Create your NESTMENT account. After registration, you&apos;ll complete your private co-buyer profile.
+              Create your DWELLORA account. After registration, you&apos;ll complete your private co-buyer profile.
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-5">

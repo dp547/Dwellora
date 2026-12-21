@@ -1,3 +1,4 @@
+import { createServerClient, type CookieOptions } from "@supabase/ssr";
 import { cookies } from "next/headers";
 import { createServerSupabaseClient } from "./supabase/server";
 import { isDemoMode } from "./supabase/config";
@@ -11,7 +12,7 @@ export interface AuthenticatedActor {
   isDemo: boolean;
 }
 
-export const DEMO_USER_COOKIE = "nestment_demo_uid";
+export const DEMO_USER_COOKIE = "dwellora_demo_uid";
 
 /**
  * Resolves the currently authenticated user on the server (API routes & Server Components).
@@ -35,7 +36,7 @@ export async function getAuthenticatedActor(): Promise<AuthenticatedActor | null
     if (demoUid.startsWith("demo-custom-")) {
       return {
         userId: demoUid,
-        email: "demo.member@nestment.in",
+        email: "demo.member@dwellora.in",
         role: "user",
         isDemo: true,
       };

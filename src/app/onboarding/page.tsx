@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -20,7 +20,7 @@ import type {
 
 export default function OnboardingPage() {
   const router = useRouter();
-  const { currentUser, updateOnboardingProfile } = useNestment();
+  const { currentUser, updateOnboardingProfile } = useDwellora();
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const [fullName, setFullName] = useState(
@@ -29,7 +29,7 @@ export default function OnboardingPage() {
   const [ageRange, setAgeRange] = useState(
     currentUser?.profile.age_range ?? "26-30"
   );
-  const [city, setCity] = useState(currentUser?.profile.city ?? "Chennai");
+  const [city, setCity] = useState(currentUser?.profile.city ?? "Bengaluru, Mumbai, Pune & more");
   const [employmentStatus, setEmploymentStatus] = useState<EmploymentStatus>(
     currentUser?.profile.employment_status ?? "salaried"
   );
@@ -63,7 +63,7 @@ export default function OnboardingPage() {
       currentUser?.preferences.preferred_property_type ?? "apartment"
     );
   const [preferredLocations, setPreferredLocations] = useState<string[]>(
-    currentUser?.preferences.preferred_locations ?? ["Chennai", "OMR"]
+    currentUser?.preferences.preferred_locations ?? ["Bengaluru, Mumbai, Pune & more", "OMR"]
   );
   const [preferredBedrooms, setPreferredBedrooms] = useState(
     currentUser?.preferences.preferred_bedrooms ?? 3
@@ -82,7 +82,7 @@ export default function OnboardingPage() {
     if (!currentUser) return;
     setFullName(currentUser.profile.full_name ?? "");
     setAgeRange(currentUser.profile.age_range ?? "26-30");
-    setCity(currentUser.profile.city ?? "Chennai");
+    setCity(currentUser.profile.city ?? "Bengaluru, Mumbai, Pune & more");
     setEmploymentStatus(currentUser.profile.employment_status ?? "salaried");
     setOccupation(currentUser.profile.occupation ?? "");
     setBio(currentUser.profile.bio ?? "");
@@ -93,7 +93,7 @@ export default function OnboardingPage() {
     setExistingMonthlyCommitmentsInr(currentUser.financial.existing_monthly_commitments_inr ?? 10_000);
     setPreferredPropertyBudgetInr(currentUser.financial.preferred_property_budget_inr ?? 9_000_000);
     setPreferredPropertyType(currentUser.preferences.preferred_property_type ?? "apartment");
-    setPreferredLocations(currentUser.preferences.preferred_locations ?? ["Chennai", "OMR"]);
+    setPreferredLocations(currentUser.preferences.preferred_locations ?? ["Bengaluru, Mumbai, Pune & more", "OMR"]);
     setPreferredBedrooms(currentUser.preferences.preferred_bedrooms ?? 3);
     setPurchaseTimeline(currentUser.preferences.purchase_timeline ?? "3_6_months");
     setPreferredGroupSize(currentUser.preferences.preferred_group_size ?? 3);
@@ -179,7 +179,7 @@ export default function OnboardingPage() {
             Complete Your Compatibility &amp; Financial Profile
           </h1>
           <p className="text-sm text-zinc-400 mt-1">
-            Used to calculate transparent co-buyer compatibility scores across Chennai micro-markets.
+            Used to calculate transparent co-buyer compatibility scores across India micro-markets.
           </p>
         </div>
 
@@ -332,7 +332,7 @@ export default function OnboardingPage() {
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="space-y-2">
-                <Label>Preferred Chennai Pilot Locations</Label>
+                <Label>Preferred All-India Edition Locations</Label>
                 <div className="flex flex-wrap gap-2">
                   {PILOT_LOCATIONS.map((loc) => {
                     const selected = preferredLocations.includes(loc);

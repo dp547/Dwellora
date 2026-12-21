@@ -4,13 +4,13 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Download, Trash2 } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
 export default function SettingsPage() {
   const router = useRouter();
-  const { currentUser, deleteCurrentAccount } = useNestment();
+  const { currentUser, deleteCurrentAccount } = useDwellora();
   const [confirmDelete, setConfirmDelete] = useState(false);
 
   if (!currentUser) return <AppShell>{null}</AppShell>;
@@ -23,7 +23,7 @@ export default function SettingsPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `nestment-my-data-${currentUser.user.id}.json`;
+    a.download = `dwellora-my-data-${currentUser.user.id}.json`;
     a.click();
     URL.revokeObjectURL(url);
   }

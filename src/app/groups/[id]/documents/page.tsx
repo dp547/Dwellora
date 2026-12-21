@@ -5,7 +5,7 @@ import { useState } from "react";
 import { CheckSquare, Download, FileText, Lock, Square, Upload } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -23,7 +23,7 @@ import type { DocumentVisibility, UploadedDocument } from "@/types/database";
 export default function GroupDocumentsPage() {
   const params = useParams<{ id: string }>();
   const { currentUser, state, toggleChecklistItem, addDocumentRecord } =
-    useNestment();
+    useDwellora();
 
   const [docTitle, setDocTitle] = useState("");
   const [docCategory, setDocCategory] =

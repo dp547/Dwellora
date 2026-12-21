@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 export const PILOT_LOCATIONS = [
-  "Chennai",
+  "Bengaluru, Mumbai, Pune & more",
   "Tambaram",
   "Sholinganallur",
   "OMR",
@@ -77,7 +77,7 @@ export const onboardingSchema = z.object({
   ]),
   preferredLocations: z
     .array(z.string())
-    .min(1, "Select at least one preferred Chennai locality"),
+    .min(1, "Select at least one preferred Bengaluru, Mumbai, Pune & more locality"),
   preferredBedrooms: z.coerce.number().int().min(1).max(6),
   purchaseTimeline: z.enum([
     "immediate",

@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ShieldAlert } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 
 export function AdminGuard({ children }: { children: React.ReactNode }) {
-  const { currentUser } = useNestment();
+  const { currentUser } = useDwellora();
 
   if (!currentUser || currentUser.user.role !== "admin") {
     return (
@@ -17,7 +17,7 @@ export function AdminGuard({ children }: { children: React.ReactNode }) {
           Administrator Authorization Required
         </h1>
         <p className="text-sm text-zinc-400">
-          Only authorized NESTMENT administrators can access admin routes and operations.
+          Only authorized DWELLORA administrators can access admin routes and operations.
         </p>
       </div>
     );

@@ -22,13 +22,13 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DisclaimerBox } from "@/components/shared/disclaimer-box";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { formatINR, formatINRCompact } from "@/lib/currency";
 import { calculateAffordability } from "@/lib/calculators";
 
 export default function PropertyDetailPage() {
   const params = useParams<{ id: string }>();
-  const { state, currentUser, toggleSaveProperty, submitReport } = useNestment();
+  const { state, currentUser, toggleSaveProperty, submitReport } = useDwellora();
   const [coBuyerCount, setCoBuyerCount] = useState(3);
   const [downPaymentPct, setDownPaymentPct] = useState(20);
   const [reportSubmitted, setReportSubmitted] = useState(false);

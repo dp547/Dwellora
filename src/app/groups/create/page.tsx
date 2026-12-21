@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -12,7 +12,7 @@ import { createGroupSchema, PILOT_LOCATIONS } from "@/lib/validators";
 
 export default function CreateGroupPage() {
   const router = useRouter();
-  const { currentUser, createGroup } = useNestment();
+  const { currentUser, createGroup } = useDwellora();
   const [name, setName] = useState("");
   const [description, setDescription] = useState("");
   const [preferredLocation, setPreferredLocation] = useState("OMR");
@@ -100,8 +100,8 @@ export default function CreateGroupPage() {
                     className="flex h-10 w-full rounded-lg border border-white/15 bg-charcoal-850 px-3 text-sm text-white"
                   >
                     {PILOT_LOCATIONS.map((loc) => (
-                      <option key={loc} value={`${loc}, Chennai`}>
-                        {loc}, Chennai
+                      <option key={loc} value={`${loc}, Bengaluru, Mumbai, Pune & more`}>
+                        {loc}, Bengaluru, Mumbai, Pune & more
                       </option>
                     ))}
                   </select>

@@ -19,7 +19,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { DisclaimerBox } from "@/components/shared/disclaimer-box";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { calculateCompatibility } from "@/lib/matching";
 import { formatBudgetBracket } from "@/lib/currency";
 import { PILOT_LOCATIONS } from "@/lib/validators";
@@ -30,7 +30,7 @@ export default function FindCoBuyersPage() {
     state,
     sendConnectionRequest,
     submitReport,
-  } = useNestment();
+  } = useDwellora();
 
   const [locationFilter, setLocationFilter] = useState("all");
   const [minScore, setMinScore] = useState(50);
@@ -120,7 +120,7 @@ export default function FindCoBuyersPage() {
           <p className="text-sm text-zinc-400 mt-1">
             {currentUser
               ? "Scores reflect location, budget bracket, contribution alignment, property type, timeline, group size, and purpose."
-              : "Previewing compatibility matches against sample Chennai profile Arjun S. Sign in for personalized scores."}
+              : "Previewing compatibility matches against sample Bengaluru, Mumbai, Pune & more profile Arjun S. Sign in for personalized scores."}
           </p>
         </div>
         {!currentUser && (
@@ -138,14 +138,14 @@ export default function FindCoBuyersPage() {
       <div className="grid gap-3 rounded-xl border border-white/10 bg-charcoal-900 p-4 sm:grid-cols-3">
         <div>
           <label className="text-xs text-zinc-400 block mb-1">
-            Preferred Chennai Locality
+            Preferred Bengaluru, Mumbai, Pune & more Locality
           </label>
           <select
             value={locationFilter}
             onChange={(e) => setLocationFilter(e.target.value)}
             className="h-10 w-full rounded-lg border border-white/15 bg-charcoal-850 px-3 text-sm text-white"
           >
-            <option value="all">All Chennai Localities</option>
+            <option value="all">All Bengaluru, Mumbai, Pune & more Localities</option>
             {PILOT_LOCATIONS.map((loc) => (
               <option key={loc} value={loc}>
                 {loc}

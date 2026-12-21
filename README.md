@@ -1,16 +1,16 @@
-# NESTMENT — AI-Powered Real Estate Co-Buying Platform
+# DWELLORA — AI-Powered Real Estate Co-Buying Platform
 
 **Tagline:** *Buy Together. Own Together.*  
-**Pilot Location:** Chennai, Tamil Nadu (OMR, Sholinganallur, Velachery, Porur, Tambaram, Medavakkam, Pallikaranai, Central Chennai)
+**Pilot Location:** India (OMR, Sholinganallur, Velachery, Porur, Tambaram, Medavakkam, Pallikaranai, Central Bengaluru, Mumbai, Pune & more)
 
 ---
 
 ## Overview
 
-NESTMENT is a full-stack real estate co-buying technology platform designed for India. It enables compatible individuals, friends, and families to combine financial visibility, model joint affordability in Indian Rupees (INR), form private co-buying groups, calculate proposed ownership shares, track legal readiness checklists, and plan structured exit options.
+DWELLORA is a full-stack real estate co-buying technology platform designed for India. It enables compatible individuals, friends, and families to combine financial visibility, model joint affordability in Indian Rupees (INR), form private co-buying groups, calculate proposed ownership shares, track legal readiness checklists, and plan structured exit options.
 
 > **Important Platform Governance Rule**  
-> NESTMENT is strictly a technology platform that facilitates co-buying coordination. NESTMENT **does not** purchase properties, collect or pool investment funds, underwrite or guarantee home loans, promise financial returns, or guarantee property resale. All ownership, financing, legal documentation, and Sub-Registrar registrations must be completed directly through independent licensed professionals and regulated institutions.
+> DWELLORA is strictly a technology platform that facilitates co-buying coordination. DWELLORA **does not** purchase properties, collect or pool investment funds, underwrite or guarantee home loans, promise financial returns, or guarantee property resale. All ownership, financing, legal documentation, and Sub-Registrar registrations must be completed directly through independent licensed professionals and regulated institutions.
 
 ---
 
@@ -29,7 +29,7 @@ NESTMENT is a full-stack real estate co-buying technology platform designed for 
 ### Public Routes
 - `/` — Landing Page (Hero, How It Works, Benefits, Featured Demo Properties, Demo Metrics, Sample Testimonials, FAQ, Footer)
 - `/how-it-works` — Step-by-step co-buying workflow
-- `/explore-properties` — Search & filter Chennai demo listings by locality, budget, type, bedrooms, and price sort
+- `/explore-properties` — Search & filter Bengaluru, Mumbai, Pune & more demo listings by locality, budget, type, bedrooms, and price sort
 - `/properties/[id]` — Property detail view, verification status badge, amenities, nearby facilities, interactive EMI split preview, and optional Google Maps embed
 - `/about` — Mission & platform boundaries
 - `/faq` — Frequently asked questions
@@ -78,7 +78,7 @@ Copy `.env.example` to `.env.local`:
 cp .env.example .env.local
 ```
 
-When `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` are omitted (or `NEXT_PUBLIC_DEMO_MODE=true`), NESTMENT automatically runs in **clearly marked Demo Mode** with 15 Chennai demo profiles, 10 demo properties, and 5 demo co-buying groups persisted in browser storage.
+When `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` are omitted (or `NEXT_PUBLIC_DEMO_MODE=true`), DWELLORA automatically runs in **clearly marked Demo Mode** with 15 Bengaluru, Mumbai, Pune & more demo profiles, 10 demo properties, and 5 demo co-buying groups persisted in browser storage.
 
 ### 4. Run Locally
 ```bash
@@ -104,7 +104,7 @@ To connect a live PostgreSQL database and Supabase Auth:
 2. Open the **SQL Editor** and run the migration scripts in order:
    - [`supabase/migrations/001_initial_schema.sql`](supabase/migrations/001_initial_schema.sql) — Creates all 22 normalized tables, foreign keys, indexes, `updated_at` triggers, and `auth.users` sync trigger.
    - [`supabase/migrations/002_rls_policies.sql`](supabase/migrations/002_rls_policies.sql) — Enables Row-Level Security (RLS) across all 22 tables and creates storage buckets (`documents`, `avatars`, `property-images`).
-   - [`supabase/migrations/003_seed_data.sql`](supabase/migrations/003_seed_data.sql) — *(Optional)* Seeds 15 demo users, 10 Chennai demo properties, and 5 sample co-buying groups.
+   - [`supabase/migrations/003_seed_data.sql`](supabase/migrations/003_seed_data.sql) — *(Optional)* Seeds 15 demo users, 10 Bengaluru, Mumbai, Pune & more demo properties, and 5 sample co-buying groups.
 3. In **Project Settings → API**, copy your Project URL and `anon` public key into `.env.local`:
    ```env
    NEXT_PUBLIC_SUPABASE_URL=https://your-project-ref.supabase.co

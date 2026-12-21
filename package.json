@@ -1,8 +1,8 @@
 {
-  "name": "nestment",
+  "name": "dwellora",
   "version": "1.0.0",
   "private": true,
-  "description": "NESTMENT - AI-Powered Real Estate Co-Buying Platform (Chennai Pilot)",
+  "description": "DWELLORA - AI-Powered Real Estate Co-Buying Platform (All-India Edition)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

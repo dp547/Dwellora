@@ -2,12 +2,12 @@
 
 import { PublicNavbar } from "@/components/layout/public-navbar";
 import { Footer } from "@/components/layout/footer";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent } from "@/components/ui/card";
 import { DisclaimerBox } from "@/components/shared/disclaimer-box";
 
 export default function FaqPage() {
-  const { state } = useNestment();
+  const { state } = useDwellora();
 
   return (
     <div className="min-h-screen bg-charcoal-950 flex flex-col">
@@ -41,7 +41,7 @@ export default function FaqPage() {
         </div>
 
         <DisclaimerBox title="Independent Legal & Financial Advice">
-          All information on NESTMENT is educational and collaborative. Always consult an independent Tamil Nadu property advocate and regulated lending institution before entering co-ownership commitments.
+          All information on DWELLORA is educational and collaborative. Always consult an independent India property advocate and regulated lending institution before entering co-ownership commitments.
         </DisclaimerBox>
       </main>
       <Footer />

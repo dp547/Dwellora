@@ -117,7 +117,7 @@ export function calculateAffordability(
     totalDownPaymentInr - totalGroupContributionProvidedInr
   );
 
-  // Includes property price + estimated 7% Tamil Nadu stamp duty & registration estimate
+  // Includes property price + estimated 7% India stamp duty & registration estimate
   const estimatedStampAndReg = Math.round(propertyPriceInr * 0.07);
   const totalGroupFinancialRequirementInr =
     propertyPriceInr + estimatedStampAndReg;

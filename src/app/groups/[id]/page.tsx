@@ -5,7 +5,7 @@ import { useState } from "react";
 import { Send, ShieldAlert } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
@@ -16,7 +16,7 @@ import { formatINR } from "@/lib/currency";
 
 export default function GroupDetailPage() {
   const params = useParams<{ id: string }>();
-  const { currentUser, state, sendGroupMessage } = useNestment();
+  const { currentUser, state, sendGroupMessage } = useDwellora();
   const [messageText, setMessageText] = useState("");
 
   if (!currentUser) return <AppShell>{null}</AppShell>;

@@ -19,9 +19,9 @@ import {
   UsersRound,
   X,
 } from "lucide-react";
-import { NestmentLogo } from "@/components/brand/logo";
+import { DwelloraLogo } from "@/components/brand/logo";
 import { DemoModeBanner } from "./demo-banner";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -41,7 +41,7 @@ const USER_NAV = [
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
-  const { currentUser, state, logout, isLoading } = useNestment();
+  const { currentUser, state, logout, isLoading } = useDwellora();
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
   const unreadCount = currentUser
@@ -58,7 +58,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   if (isLoading) {
     return (
       <div className="min-h-screen bg-charcoal-950 flex items-center justify-center">
-        <div className="text-sm text-zinc-400">Loading NESTMENT workspace...</div>
+        <div className="text-sm text-zinc-400">Loading DWELLORA workspace...</div>
       </div>
     );
   }
@@ -69,7 +69,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <DemoModeBanner />
         <div className="flex-1 flex items-center justify-center p-6">
           <div className="max-w-md w-full rounded-2xl border border-white/10 bg-charcoal-900 p-8 text-center space-y-4">
-            <NestmentLogo className="justify-center" />
+            <DwelloraLogo className="justify-center" />
             <h2 className="text-xl font-semibold text-white">Sign in required</h2>
             <p className="text-sm text-zinc-400">
               Please sign in or choose a Demo Account to access this co-buying workspace.
@@ -94,7 +94,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     <div className="flex h-full flex-col justify-between p-4">
       <div className="space-y-6">
         <div className="flex items-center justify-between px-2">
-          <NestmentLogo href="/dashboard" showTagline />
+          <DwelloraLogo href="/dashboard" showTagline />
           <button
             onClick={() => setSidebarOpen(false)}
             className="rounded-lg p-1 text-zinc-400 hover:text-white lg:hidden"
@@ -209,7 +209,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
             >
               <Menu className="h-5 w-5" />
             </button>
-            <NestmentLogo href="/dashboard" />
+            <DwelloraLogo href="/dashboard" />
             <Link
               href="/notifications"
               className="relative inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 text-zinc-200"

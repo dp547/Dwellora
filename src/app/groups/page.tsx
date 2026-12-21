@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Check, Plus, UsersRound, X } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -11,7 +11,7 @@ import { Progress } from "@/components/ui/progress";
 import { formatINRCompact } from "@/lib/currency";
 
 export default function GroupsPage() {
-  const { currentUser, state, respondToInvitation } = useNestment();
+  const { currentUser, state, respondToInvitation } = useDwellora();
   if (!currentUser) return <AppShell>{null}</AppShell>;
 
   const myGroups = state.groups.filter((g) =>

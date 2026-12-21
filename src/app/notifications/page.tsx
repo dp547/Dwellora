@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { Bell, CheckCheck } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -14,7 +14,7 @@ export default function NotificationsPage() {
     state,
     markNotificationRead,
     markAllNotificationsRead,
-  } = useNestment();
+  } = useDwellora();
 
   if (!currentUser) return <AppShell>{null}</AppShell>;
 

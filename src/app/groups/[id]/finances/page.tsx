@@ -16,7 +16,7 @@ import {
 } from "recharts";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -37,7 +37,7 @@ export default function GroupFinancesPage() {
     state,
     addGroupContribution,
     updateContributionStatus,
-  } = useNestment();
+  } = useDwellora();
 
   const [amountInr, setAmountInr] = useState(500_000);
   const [contributionType, setContributionType] =
@@ -133,8 +133,8 @@ export default function GroupFinancesPage() {
 
         <GroupSubNav groupId={group.id} />
 
-        <DisclaimerBox title="No Pooled Funds Held by NESTMENT" variant="warning">
-          NESTMENT does not collect, hold, or escrow money. Contribution statuses (Planned, Pending, Independently Verified Paid) are tracking records maintained by authorized group members.
+        <DisclaimerBox title="No Pooled Funds Held by DWELLORA" variant="warning">
+          DWELLORA does not collect, hold, or escrow money. Contribution statuses (Planned, Pending, Independently Verified Paid) are tracking records maintained by authorized group members.
         </DisclaimerBox>
 
         {/* Top KPI Grid */}

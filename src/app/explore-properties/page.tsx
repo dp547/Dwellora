@@ -9,12 +9,12 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { DisclaimerBox } from "@/components/shared/disclaimer-box";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { PILOT_LOCATIONS } from "@/lib/validators";
 import { formatINRCompact } from "@/lib/currency";
 
 export default function ExplorePropertiesPage() {
-  const { state } = useNestment();
+  const { state } = useDwellora();
   const [search, setSearch] = useState("");
   const [locality, setLocality] = useState<string>("all");
   const [propertyType, setPropertyType] = useState<string>("all");
@@ -67,14 +67,14 @@ export default function ExplorePropertiesPage() {
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <Badge>Chennai Pilot</Badge>
+              <Badge>All-India Edition</Badge>
               <Badge variant="outline">Demo Property Listings</Badge>
             </div>
             <h1 className="text-3xl font-bold text-white">
               Explore Co-Buyable Properties
             </h1>
             <p className="text-sm text-zinc-400">
-              Filter residential demo listings across Chennai micro-markets and inspect co-buyer split estimates.
+              Filter residential demo listings across India micro-markets and inspect co-buyer split estimates.
             </p>
           </div>
           <p className="text-xs text-zinc-400">
@@ -84,7 +84,7 @@ export default function ExplorePropertiesPage() {
         </div>
 
         <DisclaimerBox title="Demo Listings Notice">
-          All listings shown below are realistic sample residential listings for Chennai pilot demonstration. They are not verified live real estate offers; always perform independent title, CMDA/RERA, and Encumbrance Certificate checks.
+          All listings shown below are realistic sample residential listings for All-India Edition demonstration. They are not verified live real estate offers; always perform independent title, CMDA/RERA, and Encumbrance Certificate checks.
         </DisclaimerBox>
 
         {/* Filter Bar */}
@@ -119,7 +119,7 @@ export default function ExplorePropertiesPage() {
               onChange={(e) => setLocality(e.target.value)}
               className="h-10 rounded-lg border border-white/15 bg-charcoal-850 px-3 text-sm text-white focus:outline-none focus:ring-2 focus:ring-gold-500/60"
             >
-              <option value="all">All Chennai Locations</option>
+              <option value="all">All Bengaluru, Mumbai, Pune & more Locations</option>
               {PILOT_LOCATIONS.map((loc) => (
                 <option key={loc} value={loc}>
                   {loc}
@@ -184,7 +184,7 @@ export default function ExplorePropertiesPage() {
               No properties match your filters
             </p>
             <p className="text-sm text-zinc-400">
-              Try raising the maximum budget or selecting &ldquo;All Chennai Locations&rdquo;.
+              Try raising the maximum budget or selecting &ldquo;All Bengaluru, Mumbai, Pune & more Locations&rdquo;.
             </p>
             <Button onClick={resetFilters} variant="outline" size="sm">
               Reset Filters

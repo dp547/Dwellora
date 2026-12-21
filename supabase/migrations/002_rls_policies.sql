@@ -1,4 +1,4 @@
--- NESTMENT Row Level Security (RLS) Policies & Storage Buckets
+-- DWELLORA Row Level Security (RLS) Policies & Storage Buckets
 -- Ensures strict isolation for financial_profiles, uploaded_documents, group data, and admin operations.
 
 -- Helper functions (SECURITY DEFINER avoids infinite recursion in RLS checks)

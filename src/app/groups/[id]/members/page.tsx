@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { Trash2, UserPlus, Settings } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -22,7 +22,7 @@ export default function GroupMembersPage() {
     inviteToGroup,
     removeGroupMember,
     updateGroupSettings,
-  } = useNestment();
+  } = useDwellora();
 
   const group = state.groups.find((g) => g.id === params.id);
   const members = state.groupMembers.filter((m) => m.group_id === params.id);

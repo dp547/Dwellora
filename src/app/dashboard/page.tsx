@@ -11,7 +11,7 @@ import {
   UsersRound,
 } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -19,7 +19,7 @@ import { formatINRCompact } from "@/lib/currency";
 import { calculateCompatibility } from "@/lib/matching";
 
 export default function DashboardPage() {
-  const { currentUser, state } = useNestment();
+  const { currentUser, state } = useDwellora();
 
   if (!currentUser) return <AppShell>{null}</AppShell>;
 
@@ -79,8 +79,8 @@ export default function DashboardPage() {
             <h1 className="text-2xl font-bold text-white sm:text-3xl mt-1">
               Welcome, {currentUser.profile.full_name}
             </h1>
-            <p className="text-sm text-zinc-400">
-              Preferred Chennai areas:{" "}
+            <p className="text-sm text-zinc-400 mt-1">
+              Preferred areas:{" "}
               <span className="text-zinc-200">
                 {currentUser.preferences.preferred_locations.join(", ")}
               </span>
@@ -98,6 +98,58 @@ export default function DashboardPage() {
               </Link>
             </Button>
           </div>
+        </div>
+
+        {/* Quick Actions for fast navigation */}
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <Link
+            href="/explore-properties"
+            className="group flex items-center gap-3 rounded-xl border border-white/10 bg-charcoal-800/80 p-3.5 transition hover:border-gold-500/50 hover:bg-charcoal-800"
+          >
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400 group-hover:bg-gold-500 group-hover:text-charcoal-950 transition">
+              <Building2 className="h-4 w-4" />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-white truncate">Properties</p>
+              <p className="text-xs text-zinc-400 truncate">Browse India</p>
+            </div>
+          </Link>
+          <Link
+            href="/find-co-buyers"
+            className="group flex items-center gap-3 rounded-xl border border-white/10 bg-charcoal-800/80 p-3.5 transition hover:border-gold-500/50 hover:bg-charcoal-800"
+          >
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400 group-hover:bg-gold-500 group-hover:text-charcoal-950 transition">
+              <Sparkles className="h-4 w-4" />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-white truncate">Co-Buyers</p>
+              <p className="text-xs text-zinc-400 truncate">View matches</p>
+            </div>
+          </Link>
+          <Link
+            href="/calculator"
+            className="group flex items-center gap-3 rounded-xl border border-white/10 bg-charcoal-800/80 p-3.5 transition hover:border-gold-500/50 hover:bg-charcoal-800"
+          >
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400 group-hover:bg-gold-500 group-hover:text-charcoal-950 transition">
+              <Calculator className="h-4 w-4" />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-white truncate">Calculator</p>
+              <p className="text-xs text-zinc-400 truncate">Split & EMI</p>
+            </div>
+          </Link>
+          <Link
+            href="/groups/create"
+            className="group flex items-center gap-3 rounded-xl border border-white/10 bg-charcoal-800/80 p-3.5 transition hover:border-gold-500/50 hover:bg-charcoal-800"
+          >
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gold-500/15 text-gold-400 group-hover:bg-gold-500 group-hover:text-charcoal-950 transition">
+              <Plus className="h-4 w-4" />
+            </div>
+            <div className="min-w-0">
+              <p className="text-sm font-semibold text-white truncate">New Group</p>
+              <p className="text-xs text-zinc-400 truncate">Start co-buying</p>
+            </div>
+          </Link>
         </div>
 
         {/* Summary KPIs */}
@@ -278,7 +330,7 @@ export default function DashboardPage() {
           >
             <Building2 className="h-5 w-5 text-gold-400" />
             <div>
-              <p className="text-sm font-semibold text-white">Chennai Properties</p>
+              <p className="text-sm font-semibold text-white">Bengaluru, Mumbai, Pune & more Properties</p>
               <p className="text-xs text-zinc-400">Browse 10 pilot demo listings</p>
             </div>
           </Link>

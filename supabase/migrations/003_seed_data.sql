@@ -1,23 +1,23 @@
--- NESTMENT Demo Seed Data (Chennai Pilot)
+-- DWELLORA Demo Seed Data (All-India Edition)
 -- Clearly marked as DEMO DATA (`is_demo = TRUE`). Never represents real individuals or verified live listings.
 
 -- 15 Sample Demo Users (including 1 admin + 14 co-buyers)
 INSERT INTO public.users (id, email, phone, role, email_verified, onboarding_completed, is_demo) VALUES
-  ('10000000-0000-4000-8000-000000000001', 'arjun.subramanian@demo.nestment.in', '+91 98401 11001', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000002', 'priya.nair@demo.nestment.in', '+91 98401 11002', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000003', 'karthik.venkatesh@demo.nestment.in', '+91 98401 11003', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000004', 'divya.krishnan@demo.nestment.in', '+91 98401 11004', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000005', 'vikram.rajagopal@demo.nestment.in', '+91 98401 11005', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000006', 'ananya.sharma@demo.nestment.in', '+91 98401 11006', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000007', 'rohit.menon@demo.nestment.in', '+91 98401 11007', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000008', 'meera.iyer@demo.nestment.in', '+91 98401 11008', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000009', 'siddharth.raman@demo.nestment.in', '+91 98401 11009', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000010', 'kavya.balaji@demo.nestment.in', '+91 98401 11010', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000011', 'harish.natarajan@demo.nestment.in', '+91 98401 11011', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000012', 'sneha.srinivasan@demo.nestment.in', '+91 98401 11012', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000013', 'aditya.prakash@demo.nestment.in', '+91 98401 11013', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000014', 'lakshmi.sundaram@demo.nestment.in', '+91 98401 11014', 'user', TRUE, TRUE, TRUE),
-  ('10000000-0000-4000-8000-000000000015', 'admin.nestment@demo.nestment.in', '+91 98401 11099', 'admin', TRUE, TRUE, TRUE)
+  ('10000000-0000-4000-8000-000000000001', 'arjun.subramanian@demo.dwellora.in', '+91 98401 11001', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000002', 'priya.nair@demo.dwellora.in', '+91 98401 11002', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000003', 'karthik.venkatesh@demo.dwellora.in', '+91 98401 11003', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000004', 'divya.krishnan@demo.dwellora.in', '+91 98401 11004', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000005', 'vikram.rajagopal@demo.dwellora.in', '+91 98401 11005', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000006', 'ananya.sharma@demo.dwellora.in', '+91 98401 11006', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000007', 'rohit.menon@demo.dwellora.in', '+91 98401 11007', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000008', 'meera.iyer@demo.dwellora.in', '+91 98401 11008', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000009', 'siddharth.raman@demo.dwellora.in', '+91 98401 11009', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000010', 'kavya.balaji@demo.dwellora.in', '+91 98401 11010', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000011', 'harish.natarajan@demo.dwellora.in', '+91 98401 11011', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000012', 'sneha.srinivasan@demo.dwellora.in', '+91 98401 11012', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000013', 'aditya.prakash@demo.dwellora.in', '+91 98401 11013', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000014', 'lakshmi.sundaram@demo.dwellora.in', '+91 98401 11014', 'user', TRUE, TRUE, TRUE),
+  ('10000000-0000-4000-8000-000000000015', 'admin.dwellora@demo.dwellora.in', '+91 98401 11099', 'admin', TRUE, TRUE, TRUE)
 ON CONFLICT (id) DO NOTHING;
 
 -- User Profiles
@@ -36,7 +36,7 @@ INSERT INTO public.user_profiles (user_id, full_name, age_range, city, employmen
   ('10000000-0000-4000-8000-000000000012', 'Sneha Srinivasan', '26-30', 'Chennai', 'salaried', 'Biotech Researcher', 'Searching for calm gated communities in Porur with strong RERA records.'),
   ('10000000-0000-4000-8000-000000000013', 'Aditya Prakash', '36-40', 'Chennai', 'nri', 'Principal Engineer', 'NRI planning joint family/peer co-ownership in Velachery or OMR.'),
   ('10000000-0000-4000-8000-000000000014', 'Lakshmi Sundaram', '31-35', 'Chennai', 'salaried', 'Healthcare Operations Lead', 'Preferring Tambaram or Pallikaranai 3BHK units near hospitals and transit.'),
-  ('10000000-0000-4000-8000-000000000015', 'Nandini Rao (Admin)', '31-35', 'Chennai', 'salaried', 'Platform Trust & Safety Lead', 'NESTMENT Platform Administrator (Demo).')
+  ('10000000-0000-4000-8000-000000000015', 'Nandini Rao (Admin)', '31-35', 'Chennai', 'salaried', 'Platform Trust & Safety Lead', 'DWELLORA Platform Administrator (Demo).')
 ON CONFLICT (user_id) DO NOTHING;
 
 -- Financial Profiles (Demo figures in INR)
@@ -79,16 +79,16 @@ ON CONFLICT (user_id) DO NOTHING;
 
 -- 10 Sample Chennai Demo Properties
 INSERT INTO public.properties (id, title, location, locality, city, state, price_inr, property_type, bedrooms, bathrooms, built_up_area_sqft, description, amenities, nearby_facilities, latitude, longitude, verification_status, is_demo) VALUES
-  ('20000000-0000-4000-8000-000000000001', 'Aurelia Residences OMR', 'OMR IT Corridor, Chennai', 'OMR', 'Chennai', 'Tamil Nadu', 9000000, 'apartment', 3, 3, 1680, '[DEMO LISTING] Contemporary 3BHK sky-terrace residence along Old Mahabalipuram Road designed for co-living professionals.', ARRAY['Clubhouse', '24/7 Security', 'EV Charging', 'Gymnasium', 'Covered Parking', 'Solar Backup'], ARRAY['TCS Siruseri (3.2 km)', 'Upcoming Metro Station (900 m)', 'Chettinad Health City (4.5 km)'], 12.8812, 80.2279, 'verified', TRUE),
-  ('20000000-0000-4000-8000-000000000002', 'Sholinganallur Crest Towers', 'Sholinganallur Junction, Chennai', 'Sholinganallur', 'Chennai', 'Tamil Nadu', 10500000, 'apartment', 3, 3, 1820, '[DEMO LISTING] Spacious corner 3BHK unit in a gated enclave near Sholinganallur tech parks.', ARRAY['Swimming Pool', 'Co-Working Lounge', 'Jogging Track', 'CCTV', 'Power Backup'], ARRAY['Infosys & Wipro Campus (2.1 km)', 'Gleneagles Global Hospital (3.8 km)', 'PSBB Millennium School (1.8 km)'], 12.9010, 80.2279, 'verified', TRUE),
-  ('20000000-0000-4000-8000-000000000003', 'Velachery Heritage Greens', 'Velachery Main Road, Chennai', 'Velachery', 'Chennai', 'Tamil Nadu', 12400000, 'apartment', 3, 3, 1950, '[DEMO LISTING] Central South Chennai residence close to MRTS and Phoenix Marketcity.', ARRAY['Rooftop Garden', 'Gym', 'Intercom', 'Rainwater Harvesting', '2 Covered Car Parks'], ARRAY['Phoenix Marketcity (1.4 km)', 'Velachery MRTS (1.1 km)', 'IIT Madras Gate (4.2 km)'], 12.9815, 80.2180, 'verified', TRUE),
-  ('20000000-0000-4000-8000-000000000004', 'Porur Lakeview Enclave', 'Mount Poonamallee Road, Porur, Chennai', 'Porur', 'Chennai', 'Tamil Nadu', 7800000, 'apartment', 3, 2, 1460, '[DEMO LISTING] Value-focused 3BHK apartment overlooking Porur Lake with easy DLF IT Park access.', ARRAY['Children Play Area', 'Multipurpose Hall', '24/7 Water Supply', 'Security'], ARRAY['DLF IT Park (2.4 km)', 'Sri Ramachandra Medical Centre (1.6 km)', 'Porur Junction (1.2 km)'], 13.0382, 80.1565, 'verification_pending', TRUE),
-  ('20000000-0000-4000-8000-000000000005', 'Medavakkam Courtyard Villas', 'Medavakkam-Mambakkam Link Rd, Chennai', 'Medavakkam', 'Chennai', 'Tamil Nadu', 14200000, 'villa', 4, 4, 2450, '[DEMO LISTING] Gated duplex villa ideal for 3-4 co-buyers seeking shared equity and private garden spaces.', ARRAY['Private Garden', 'Clubhouse', 'Solar Water Heater', 'Visitor Parking', 'Gated Security'], ARRAY['Medavakkam Bus Terminus (2.0 km)', 'Pallikaranai Marsh Eco Park (3.1 km)', 'Vels University (4.0 km)'], 12.9171, 80.1923, 'verified', TRUE),
-  ('20000000-0000-4000-8000-000000000006', 'Tambaram East Horizon Homes', 'Tambaram East, Chennai', 'Tambaram', 'Chennai', 'Tamil Nadu', 6800000, 'apartment', 3, 2, 1340, '[DEMO LISTING] Accessible residential apartment near Tambaram railway station and GST Road.', ARRAY['Lift', 'Power Backup', 'Covered Two-Wheeler & Car Parking', 'CCTV'], ARRAY['Tambaram Railway Station (2.2 km)', 'Madras Christian College (2.5 km)', 'Chromepet GH (4.8 km)'], 12.9249, 80.1275, 'unverified', TRUE),
-  ('20000000-0000-4000-8000-000000000007', 'Pallikaranai Eco Heights', 'Velachery-Tambaram Main Rd, Pallikaranai', 'Pallikaranai', 'Chennai', 'Tamil Nadu', 8200000, 'apartment', 3, 2, 1520, '[DEMO LISTING] Modern mid-rise apartments connecting Velachery, OMR, and GST Road.', ARRAY['Gymnasium', 'Indoor Games', 'EV Charging Point', 'Fire Safety'], ARRAY['Kamakshi Memorial Hospital (2.9 km)', 'NIOT Campus (1.7 km)', 'Velachery Bypass (3.5 km)'], 12.9394, 80.2059, 'verified', TRUE),
-  ('20000000-0000-4000-8000-000000000008', 'OMR Navallur Sky Penthouse', 'Navallur OMR, Chennai', 'OMR', 'Chennai', 'Tamil Nadu', 16500000, 'penthouse', 4, 4, 2780, '[DEMO LISTING] Dual-level penthouse designed for multi-partner ownership with separate private suites.', ARRAY['Private Deck', 'Infinity Pool Access', 'Concierge Desk', 'Smart Locks', '3 Car Parks'], ARRAY['Marina Mall OMR (1.0 km)', 'SIPCOT IT Park (2.8 km)', 'Hindustan University (4.1 km)'], 12.8458, 80.2265, 'verification_pending', TRUE),
-  ('20000000-0000-4000-8000-000000000009', 'Tambaram Independent Corner Plot & Villa', 'Selaiyur, Tambaram, Chennai', 'Tambaram', 'Chennai', 'Tamil Nadu', 9600000, 'independent_house', 3, 3, 1850, '[DEMO LISTING] Independent two-storey house with dual-entry layout suitable for two co-owning families.', ARRAY['Terrace Solar Provision', 'Rainwater Sump', '2 Car Garages', 'Compound Wall'], ARRAY['Camp Road Junction (1.3 km)', 'Bharath University (2.1 km)', 'Tambaram Sanatorium (3.4 km)'], 12.9122, 80.1419, 'unverified', TRUE),
-  ('20000000-0000-4000-8000-000000000010', 'Chennai Central Boutique Residences', 'Guindy-Velachery Link, Chennai', 'Chennai', 'Chennai', 'Tamil Nadu', 11200000, 'apartment', 3, 3, 1740, '[DEMO LISTING] Boutique low-density 3BHK apartments with quick metro access to Guindy and Anna Salai.', ARRAY['Rooftop Lounge', 'Fitness Studio', '24x7 Security', 'EV Bay'], ARRAY['Guindy Metro (2.3 km)', 'Olympia Tech Park (2.7 km)', 'Velachery Checkpost (1.5 km)'], 13.0068, 80.2206, 'verified', TRUE)
+  ('20000000-0000-4000-8000-000000000001', 'Aurelia Residences OMR', 'OMR IT Corridor, Chennai', 'OMR', 'Chennai', 'India', 9000000, 'apartment', 3, 3, 1680, '[DEMO LISTING] Contemporary 3BHK sky-terrace residence along Old Mahabalipuram Road designed for co-living professionals.', ARRAY['Clubhouse', '24/7 Security', 'EV Charging', 'Gymnasium', 'Covered Parking', 'Solar Backup'], ARRAY['TCS Siruseri (3.2 km)', 'Upcoming Metro Station (900 m)', 'Chettinad Health City (4.5 km)'], 12.8812, 80.2279, 'verified', TRUE),
+  ('20000000-0000-4000-8000-000000000002', 'Sholinganallur Crest Towers', 'Sholinganallur Junction, Chennai', 'Sholinganallur', 'Chennai', 'India', 10500000, 'apartment', 3, 3, 1820, '[DEMO LISTING] Spacious corner 3BHK unit in a gated enclave near Sholinganallur tech parks.', ARRAY['Swimming Pool', 'Co-Working Lounge', 'Jogging Track', 'CCTV', 'Power Backup'], ARRAY['Infosys & Wipro Campus (2.1 km)', 'Gleneagles Global Hospital (3.8 km)', 'PSBB Millennium School (1.8 km)'], 12.9010, 80.2279, 'verified', TRUE),
+  ('20000000-0000-4000-8000-000000000003', 'Velachery Heritage Greens', 'Velachery Main Road, Chennai', 'Velachery', 'Chennai', 'India', 12400000, 'apartment', 3, 3, 1950, '[DEMO LISTING] Central South Chennai residence close to MRTS and Phoenix Marketcity.', ARRAY['Rooftop Garden', 'Gym', 'Intercom', 'Rainwater Harvesting', '2 Covered Car Parks'], ARRAY['Phoenix Marketcity (1.4 km)', 'Velachery MRTS (1.1 km)', 'IIT Madras Gate (4.2 km)'], 12.9815, 80.2180, 'verified', TRUE),
+  ('20000000-0000-4000-8000-000000000004', 'Porur Lakeview Enclave', 'Mount Poonamallee Road, Porur, Chennai', 'Porur', 'Chennai', 'India', 7800000, 'apartment', 3, 2, 1460, '[DEMO LISTING] Value-focused 3BHK apartment overlooking Porur Lake with easy DLF IT Park access.', ARRAY['Children Play Area', 'Multipurpose Hall', '24/7 Water Supply', 'Security'], ARRAY['DLF IT Park (2.4 km)', 'Sri Ramachandra Medical Centre (1.6 km)', 'Porur Junction (1.2 km)'], 13.0382, 80.1565, 'verification_pending', TRUE),
+  ('20000000-0000-4000-8000-000000000005', 'Medavakkam Courtyard Villas', 'Medavakkam-Mambakkam Link Rd, Chennai', 'Medavakkam', 'Chennai', 'India', 14200000, 'villa', 4, 4, 2450, '[DEMO LISTING] Gated duplex villa ideal for 3-4 co-buyers seeking shared equity and private garden spaces.', ARRAY['Private Garden', 'Clubhouse', 'Solar Water Heater', 'Visitor Parking', 'Gated Security'], ARRAY['Medavakkam Bus Terminus (2.0 km)', 'Pallikaranai Marsh Eco Park (3.1 km)', 'Vels University (4.0 km)'], 12.9171, 80.1923, 'verified', TRUE),
+  ('20000000-0000-4000-8000-000000000006', 'Tambaram East Horizon Homes', 'Tambaram East, Chennai', 'Tambaram', 'Chennai', 'India', 6800000, 'apartment', 3, 2, 1340, '[DEMO LISTING] Accessible residential apartment near Tambaram railway station and GST Road.', ARRAY['Lift', 'Power Backup', 'Covered Two-Wheeler & Car Parking', 'CCTV'], ARRAY['Tambaram Railway Station (2.2 km)', 'Madras Christian College (2.5 km)', 'Chromepet GH (4.8 km)'], 12.9249, 80.1275, 'unverified', TRUE),
+  ('20000000-0000-4000-8000-000000000007', 'Pallikaranai Eco Heights', 'Velachery-Tambaram Main Rd, Pallikaranai', 'Pallikaranai', 'Chennai', 'India', 8200000, 'apartment', 3, 2, 1520, '[DEMO LISTING] Modern mid-rise apartments connecting Velachery, OMR, and GST Road.', ARRAY['Gymnasium', 'Indoor Games', 'EV Charging Point', 'Fire Safety'], ARRAY['Kamakshi Memorial Hospital (2.9 km)', 'NIOT Campus (1.7 km)', 'Velachery Bypass (3.5 km)'], 12.9394, 80.2059, 'verified', TRUE),
+  ('20000000-0000-4000-8000-000000000008', 'OMR Navallur Sky Penthouse', 'Navallur OMR, Chennai', 'OMR', 'Chennai', 'India', 16500000, 'penthouse', 4, 4, 2780, '[DEMO LISTING] Dual-level penthouse designed for multi-partner ownership with separate private suites.', ARRAY['Private Deck', 'Infinity Pool Access', 'Concierge Desk', 'Smart Locks', '3 Car Parks'], ARRAY['Marina Mall OMR (1.0 km)', 'SIPCOT IT Park (2.8 km)', 'Hindustan University (4.1 km)'], 12.8458, 80.2265, 'verification_pending', TRUE),
+  ('20000000-0000-4000-8000-000000000009', 'Tambaram Independent Corner Plot & Villa', 'Selaiyur, Tambaram, Chennai', 'Tambaram', 'Chennai', 'India', 9600000, 'independent_house', 3, 3, 1850, '[DEMO LISTING] Independent two-storey house with dual-entry layout suitable for two co-owning families.', ARRAY['Terrace Solar Provision', 'Rainwater Sump', '2 Car Garages', 'Compound Wall'], ARRAY['Camp Road Junction (1.3 km)', 'Bharath University (2.1 km)', 'Tambaram Sanatorium (3.4 km)'], 12.9122, 80.1419, 'unverified', TRUE),
+  ('20000000-0000-4000-8000-000000000010', 'Chennai Central Boutique Residences', 'Guindy-Velachery Link, Chennai', 'Chennai', 'Chennai', 'India', 11200000, 'apartment', 3, 3, 1740, '[DEMO LISTING] Boutique low-density 3BHK apartments with quick metro access to Guindy and Anna Salai.', ARRAY['Rooftop Lounge', 'Fitness Studio', '24x7 Security', 'EV Bay'], ARRAY['Guindy Metro (2.3 km)', 'Olympia Tech Park (2.7 km)', 'Velachery Checkpost (1.5 km)'], 13.0068, 80.2206, 'verified', TRUE)
 ON CONFLICT (id) DO NOTHING;
 
 -- 5 Sample Co-Buying Groups
@@ -124,8 +124,8 @@ ON CONFLICT (group_id, user_id) DO NOTHING;
 
 -- Sample Invitations
 INSERT INTO public.group_invitations (group_id, inviter_id, invitee_user_id, invitee_email, status, message) VALUES
-  ('30000000-0000-4000-8000-000000000002', '10000000-0000-4000-8000-000000000004', '10000000-0000-4000-8000-000000000001', 'arjun.subramanian@demo.nestment.in', 'pending', 'Hi Arjun, we are exploring 3BHK units in Porur and think your profile aligns well.'),
-  ('30000000-0000-4000-8000-000000000005', '10000000-0000-4000-8000-000000000008', '10000000-0000-4000-8000-000000000014', 'lakshmi.sundaram@demo.nestment.in', 'pending', 'Looking for a second co-owner for our Tambaram East independent house shortlist.');
+  ('30000000-0000-4000-8000-000000000002', '10000000-0000-4000-8000-000000000004', '10000000-0000-4000-8000-000000000001', 'arjun.subramanian@demo.dwellora.in', 'pending', 'Hi Arjun, we are exploring 3BHK units in Porur and think your profile aligns well.'),
+  ('30000000-0000-4000-8000-000000000005', '10000000-0000-4000-8000-000000000008', '10000000-0000-4000-8000-000000000014', 'lakshmi.sundaram@demo.dwellora.in', 'pending', 'Looking for a second co-owner for our Tambaram East independent house shortlist.');
 
 -- Sample Financial Calculation
 INSERT INTO public.financial_calculations (user_id, group_id, property_id, title, property_price_inr, co_buyer_count, down_payment_percent, annual_interest_rate, loan_tenure_years, total_down_payment_inr, loan_amount_inr, estimated_monthly_emi_inr) VALUES

@@ -21,7 +21,7 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { PropertyCard } from "@/components/properties/property-card";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { formatINRCompact } from "@/lib/currency";
 
 const STEPS = [
@@ -29,7 +29,7 @@ const STEPS = [
     step: "01",
     title: "Create Your Co-Buyer Profile",
     description:
-      "Share your Chennai locality preferences, target timeline, and private contribution capacity securely.",
+      "Share your Bengaluru, Mumbai, Pune & more locality preferences, target timeline, and private contribution capacity securely.",
     icon: Users,
   },
   {
@@ -69,7 +69,7 @@ const BENEFITS = [
     icon: PieChart,
   },
   {
-    title: "Chennai Pilot Focus",
+    title: "All-India Edition Focus",
     description:
       "Curated demo inventory across OMR, Sholinganallur, Velachery, Porur, Tambaram, Medavakkam, and Pallikaranai.",
     icon: Building2,
@@ -85,26 +85,26 @@ const BENEFITS = [
 const SAMPLE_TESTIMONIALS = [
   {
     quote:
-      "Sample Story: Individually a ₹90 Lakh 3BHK in Sholinganallur felt 4 years away. Modeling a 3-way split on NESTMENT showed us how ₹45L combined down payment makes it achievable.",
+      "Sample Story: Individually a ₹90 Lakh 3BHK in Sholinganallur felt 4 years away. Modeling a 3-way split on DWELLORA showed us how ₹45L combined down payment makes it achievable.",
     author: "Arjun S. & Co-Buyers (Sample Demo Persona)",
-    location: "OMR IT Corridor, Chennai",
+    location: "OMR IT Corridor, Bengaluru, Mumbai, Pune & more",
   },
   {
     quote:
-      "Sample Story: The compatibility breakdown and legal checklist gave our group clear questions to take to our Chennai property advocate before paying any token advance.",
+      "Sample Story: The compatibility breakdown and legal checklist gave our group clear questions to take to our Bengaluru, Mumbai, Pune & more property advocate before paying any token advance.",
     author: "Priya N. (Sample Demo Persona)",
-    location: "Sholinganallur, Chennai",
+    location: "Sholinganallur, Bengaluru, Mumbai, Pune & more",
   },
   {
     quote:
       "Sample Story: Having planned vs. verified contributions and proposed equity percentages in one place kept our family co-buying discussions completely transparent.",
     author: "Rohit M. (Sample Demo Persona)",
-    location: "Velachery, Chennai",
+    location: "Velachery, Bengaluru, Mumbai, Pune & more",
   },
 ];
 
 export default function HomePage() {
-  const { state } = useNestment();
+  const { state } = useDwellora();
   const featured = state.properties.slice(0, 3);
   const [openFaq, setOpenFaq] = useState<string | null>(state.faqs[0]?.id ?? null);
 
@@ -123,7 +123,7 @@ export default function HomePage() {
               className="space-y-6"
             >
               <Badge className="px-3 py-1 text-xs">
-                Chennai Pilot · Real Estate Co-Buying Platform
+                All-India Edition · Real Estate Co-Buying Platform
               </Badge>
               <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl leading-[1.1]">
                 Your Dream Home Doesn&apos;t Have to Be a{" "}
@@ -159,7 +159,7 @@ export default function HomePage() {
                     <p className="text-sm font-bold text-gold-400">₹53 Lakh / yr</p>
                   </div>
                   <div className="rounded-lg bg-charcoal-850 p-2.5 border border-white/5">
-                    <p className="text-[11px] text-zinc-400">Target Chennai Home</p>
+                    <p className="text-[11px] text-zinc-400">Target Bengaluru, Mumbai, Pune & more Home</p>
                     <p className="text-sm font-bold text-white">₹90 Lakh 3BHK</p>
                   </div>
                 </div>
@@ -175,7 +175,7 @@ export default function HomePage() {
               <div className="relative overflow-hidden rounded-2xl border border-gold-500/25 bg-charcoal-900 shadow-2xl">
                 <img
                   src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85"
-                  alt="Modern residential architecture in Chennai"
+                  alt="Modern residential architecture across India"
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/20 to-transparent" />
@@ -202,14 +202,14 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
             <div className="mb-4 flex items-center justify-between">
               <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
-                Chennai Pilot Snapshot (Clearly Identified Demo Data)
+                All-India Edition Snapshot (Clearly Identified Demo Data)
               </p>
               <Badge variant="outline">Demo Metrics</Badge>
             </div>
             <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
               {[
                 { label: "Demo Co-Buyer Profiles", value: "15" },
-                { label: "Chennai Demo Listings", value: "10" },
+                { label: "Bengaluru, Mumbai, Pune & more Demo Listings", value: "10" },
                 { label: "Active Demo Groups", value: "5" },
                 { label: "Pilot Micro-Markets", value: "8" },
               ].map((stat) => (
@@ -224,7 +224,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* How NESTMENT Works */}
+        {/* How DWELLORA Works */}
         <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="max-w-2xl space-y-2 mb-10">
             <p className="text-xs font-semibold uppercase tracking-wider text-gold-400">
@@ -273,7 +273,7 @@ export default function HomePage() {
           <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
             <div className="max-w-2xl space-y-2 mb-10">
               <p className="text-xs font-semibold uppercase tracking-wider text-gold-400">
-                Why Co-Buy with NESTMENT
+                Why Co-Buy with DWELLORA
               </p>
               <h2 className="text-3xl font-bold text-white">
                 Built for Clarity, Privacy, and Legal Readiness
@@ -311,7 +311,7 @@ export default function HomePage() {
           <div className="flex flex-wrap items-end justify-between gap-4 mb-10">
             <div className="space-y-2">
               <p className="text-xs font-semibold uppercase tracking-wider text-gold-400">
-                Chennai Pilot Inventory (Demo Listings)
+                All-India Edition Inventory (Demo Listings)
               </p>
               <h2 className="text-3xl font-bold text-white">
                 Featured Residential Properties

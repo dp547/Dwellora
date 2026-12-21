@@ -3,14 +3,14 @@
 import { useState } from "react";
 import { AppShell } from "@/components/layout/app-shell";
 import { AdminGuard, AdminSubNav } from "@/components/admin/admin-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 
 export default function AdminOverviewPage() {
-  const { state, adminUpdateFaq } = useNestment();
+  const { state, adminUpdateFaq } = useDwellora();
   const [editingId, setEditingId] = useState<string | null>(null);
   const [q, setQ] = useState("");
   const [a, setA] = useState("");
@@ -29,7 +29,7 @@ export default function AdminOverviewPage() {
               Platform Administration
             </p>
             <h1 className="text-2xl font-bold text-white mt-1">
-              NESTMENT Admin Console
+              DWELLORA Admin Console
             </h1>
           </div>
 

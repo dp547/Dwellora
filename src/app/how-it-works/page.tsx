@@ -17,12 +17,12 @@ const WORKFLOW = [
   {
     icon: Users,
     title: "1. Onboard & Set Private Financial Capacity",
-    body: "Provide your preferred Chennai localities (OMR, Sholinganallur, Velachery, Porur, Tambaram, Medavakkam, Pallikaranai), target budget, and available down payment. Exact salary and savings stay strictly private.",
+    body: "Provide your preferred Bengaluru, Mumbai, Pune & more localities (OMR, Sholinganallur, Velachery, Porur, Tambaram, Medavakkam, Pallikaranai), target budget, and available down payment. Exact salary and savings stay strictly private.",
   },
   {
     icon: Handshake,
     title: "2. Discover Compatible Co-Buyers (0–100 Score)",
-    body: "NESTMENT calculates transparent compatibility scores across 7 objective dimensions—location overlap, budget alignment, contribution balance, property type, timeline, group size, and purpose.",
+    body: "DWELLORA calculates transparent compatibility scores across 7 objective dimensions—location overlap, budget alignment, contribution balance, property type, timeline, group size, and purpose.",
   },
   {
     icon: CheckCircle2,
@@ -37,12 +37,12 @@ const WORKFLOW = [
   {
     icon: FileCheck2,
     title: "5. Complete Legal Readiness Checklists",
-    body: "Follow a 15-point Tamil Nadu property due-diligence checklist covering EC, patta/title verification, CMDA/RERA checks, co-ownership agreements, and Sub-Registrar registration with an independent lawyer.",
+    body: "Follow a 15-point India property due-diligence checklist covering EC, patta/title verification, CMDA/RERA checks, co-ownership agreements, and Sub-Registrar registration with an independent lawyer.",
   },
   {
     icon: PieChart,
     title: "6. Track Contributions & Exit Readiness",
-    body: "Log planned, pending, or independently verified contributions (no pooled money is collected by NESTMENT) and document structured exit options in advance.",
+    body: "Log planned, pending, or independently verified contributions (no pooled money is collected by DWELLORA) and document structured exit options in advance.",
   },
 ];
 
@@ -56,7 +56,7 @@ export default function HowItWorksPage() {
             Co-Buying Process
           </p>
           <h1 className="text-3xl font-bold text-white sm:text-4xl">
-            How NESTMENT Facilitates Collaborative Homeownership
+            How DWELLORA Facilitates Collaborative Homeownership
           </h1>
           <p className="text-zinc-400 max-w-2xl">
             Designed around transparency, individual financial privacy, and proper Indian property law compliance.
@@ -81,7 +81,7 @@ export default function HowItWorksPage() {
         </div>
 
         <DisclaimerBox title="Important Platform Boundary">
-          NESTMENT does not purchase properties, hold pooled investor funds, underwrite or guarantee home loans, promise financial returns, or guarantee property resale. All legal and financial execution occurs directly with licensed Indian institutions and professionals.
+          DWELLORA does not purchase properties, hold pooled investor funds, underwrite or guarantee home loans, promise financial returns, or guarantee property resale. All legal and financial execution occurs directly with licensed Indian institutions and professionals.
         </DisclaimerBox>
 
         <div className="flex flex-wrap gap-3">

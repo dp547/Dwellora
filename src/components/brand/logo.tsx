@@ -7,7 +7,7 @@ interface LogoProps {
   className?: string;
 }
 
-export function NestmentLogo({
+export function DwelloraLogo({
   href = "/",
   showTagline = false,
   className,

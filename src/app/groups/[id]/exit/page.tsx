@@ -5,7 +5,7 @@ import { useState } from "react";
 import { ArrowRightLeft } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
 import { GroupSubNav } from "@/components/groups/group-nav";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -22,7 +22,7 @@ export default function GroupExitPage() {
     state,
     submitExitRequest,
     updateExitRequestStatus,
-  } = useNestment();
+  } = useDwellora();
 
   const group = state.groups.find((g) => g.id === params.id);
   const members = state.groupMembers.filter((m) => m.group_id === params.id);
@@ -96,7 +96,7 @@ export default function GroupExitPage() {
         <GroupSubNav groupId={group.id} />
 
         <DisclaimerBox title="No Resale or Replacement Guarantee" variant="warning">
-          Submitting an exit request coordinates group communication only. NESTMENT does not guarantee that a replacement co-owner or buyer will be found. All ownership transfers remain subject to applicable Indian law, lender NOC/approval, co-ownership agreement terms, and Sub-Registrar registration.
+          Submitting an exit request coordinates group communication only. DWELLORA does not guarantee that a replacement co-owner or buyer will be found. All ownership transfers remain subject to applicable Indian law, lender NOC/approval, co-ownership agreement terms, and Sub-Registrar registration.
         </DisclaimerBox>
 
         <div className="grid gap-6 lg:grid-cols-12">

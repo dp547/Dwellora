@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ShieldCheck } from "lucide-react";
-import { NestmentLogo } from "@/components/brand/logo";
+import { DwelloraLogo } from "@/components/brand/logo";
 
 export function Footer() {
   return (
@@ -8,9 +8,9 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-8 md:grid-cols-4">
           <div className="space-y-4">
-            <NestmentLogo showTagline />
+            <DwelloraLogo showTagline />
             <p className="text-sm leading-relaxed text-zinc-400">
-              India&apos;s collaborative real estate co-buying technology platform, piloting across key residential corridors in Chennai, Tamil Nadu.
+              India&apos;s collaborative real estate co-buying technology platform, piloting across key residential corridors in India.
             </p>
           </div>
 
@@ -67,9 +67,9 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-3 text-sm font-semibold text-white">Chennai Pilot Hubs</h4>
+            <h4 className="mb-3 text-sm font-semibold text-white">All-India Edition Hubs</h4>
             <p className="text-xs leading-relaxed text-zinc-400">
-              OMR · Sholinganallur · Velachery · Porur · Tambaram · Medavakkam · Pallikaranai · Chennai Central
+              OMR · Sholinganallur · Velachery · Porur · Tambaram · Medavakkam · Pallikaranai · Bengaluru, Mumbai, Pune & more Central
             </p>
           </div>
         </div>
@@ -79,13 +79,13 @@ export function Footer() {
             <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-gold-400" />
             <p>
               <strong className="text-zinc-200">Platform Governance Notice:</strong>{" "}
-              NESTMENT is a technology platform that facilitates co-buying discovery, financial modeling, and workflow coordination. NESTMENT does not purchase properties, collect or hold pooled investment funds, guarantee home loans, promise financial returns, or guarantee property resale. All property title checks, financing, agreements, and Sub-Registrar registrations must be completed directly through independent licensed professionals and regulated financial institutions.
+              DWELLORA is a technology platform that facilitates co-buying discovery, financial modeling, and workflow coordination. DWELLORA does not purchase properties, collect or hold pooled investment funds, guarantee home loans, promise financial returns, or guarantee property resale. All property title checks, financing, agreements, and Sub-Registrar registrations must be completed directly through independent licensed professionals and regulated financial institutions.
             </p>
           </div>
         </div>
 
         <div className="mt-6 flex flex-col items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-zinc-500 sm:flex-row">
-          <p>© {new Date().getFullYear()} NESTMENT Technologies (Chennai Pilot). Demo Platform.</p>
+          <p>© {new Date().getFullYear()} DWELLORA Technologies (All-India Edition). Demo Platform.</p>
           <p>Buy Together. Own Together.</p>
         </div>
       </div>

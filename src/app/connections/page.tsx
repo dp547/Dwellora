@@ -2,13 +2,13 @@
 
 import { Check, ShieldBan, UserCheck, X } from "lucide-react";
 import { AppShell } from "@/components/layout/app-shell";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 
 export default function ConnectionsPage() {
-  const { currentUser, state, respondToConnection } = useNestment();
+  const { currentUser, state, respondToConnection } = useDwellora();
   if (!currentUser) return <AppShell>{null}</AppShell>;
 
   const myConns = state.connections.filter(

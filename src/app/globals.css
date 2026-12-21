@@ -4,25 +4,25 @@
 
 @layer base {
   :root {
-    --background: 240 10% 4%;
+    --background: 220 55% 19%;
     --foreground: 210 40% 98%;
-    --card: 240 8% 8%;
+    --card: 270 9% 17%;
     --card-foreground: 210 40% 98%;
-    --popover: 240 8% 9%;
+    --popover: 270 9% 17%;
     --popover-foreground: 210 40% 98%;
-    --primary: 42 74% 60%;
-    --primary-foreground: 240 10% 5%;
-    --secondary: 240 7% 13%;
+    --primary: 36 100% 64%;
+    --primary-foreground: 220 55% 12%;
+    --secondary: 270 9% 21%;
     --secondary-foreground: 210 40% 98%;
-    --muted: 240 6% 14%;
-    --muted-foreground: 220 9% 64%;
-    --accent: 240 7% 16%;
-    --accent-foreground: 42 74% 65%;
+    --muted: 270 9% 22%;
+    --muted-foreground: 220 15% 72%;
+    --accent: 220 45% 25%;
+    --accent-foreground: 36 100% 64%;
     --destructive: 0 72% 51%;
     --destructive-foreground: 210 40% 98%;
-    --border: 240 6% 18%;
-    --input: 240 6% 18%;
-    --ring: 42 74% 60%;
+    --border: 220 35% 28%;
+    --input: 220 35% 28%;
+    --ring: 36 100% 64%;
     --radius: 0.75rem;
   }
 }
@@ -43,12 +43,12 @@
   height: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #09090b;
+  background: #16284c;
 }
 ::-webkit-scrollbar-thumb {
-  background: #27272f;
+  background: #2c2830;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #3f3f4a;
+  background: #3d3742;
 }

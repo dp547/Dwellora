@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Menu, X, ArrowRight, LayoutDashboard } from "lucide-react";
-import { NestmentLogo } from "@/components/brand/logo";
+import { DwelloraLogo } from "@/components/brand/logo";
 import { Button } from "@/components/ui/button";
 import { DemoModeBanner } from "./demo-banner";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { cn } from "@/lib/utils";
 
 const NAV_LINKS = [
@@ -20,14 +20,14 @@ const NAV_LINKS = [
 
 export function PublicNavbar() {
   const pathname = usePathname();
-  const { currentUser } = useNestment();
+  const { currentUser } = useDwellora();
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
     <header className="sticky top-0 z-40 border-b border-white/10 bg-charcoal-950/90 backdrop-blur-md">
       <DemoModeBanner />
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <NestmentLogo showTagline />
+        <DwelloraLogo showTagline />
 
         <nav className="hidden items-center gap-7 md:flex">
           {NAV_LINKS.map((item) => {

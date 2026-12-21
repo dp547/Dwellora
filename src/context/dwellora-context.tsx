@@ -39,8 +39,8 @@ import type {
   VerificationStatus,
 } from "@/types/database";
 
-const STORAGE_KEY = "nestment_demo_state_v1";
-const DEMO_COOKIE = "nestment_demo_uid";
+const STORAGE_KEY = "dwellora_demo_state_v1";
+const DEMO_COOKIE = "dwellora_demo_uid";
 
 export interface DemoStoreState {
   currentUserId: string | null;
@@ -66,9 +66,9 @@ export interface DemoStoreState {
 const DEFAULT_FAQS = [
   {
     id: "faq-1",
-    question: "Does NESTMENT purchase properties or hold pooled investment funds?",
+    question: "Does DWELLORA purchase properties or hold pooled investment funds?",
     answer:
-      "No. NESTMENT is strictly a technology platform that helps compatible individuals discover each other, plan affordability, and organize co-buying workflows. All payments, loans, and registrations happen directly through regulated banks, sellers, and Sub-Registrar Offices.",
+      "No. DWELLORA is strictly a technology platform that helps compatible individuals discover each other, plan affordability, and organize co-buying workflows. All payments, loans, and registrations happen directly through regulated banks, sellers, and Sub-Registrar Offices.",
   },
   {
     id: "faq-2",
@@ -80,19 +80,19 @@ const DEFAULT_FAQS = [
     id: "faq-3",
     question: "Are combined incomes guaranteed for a joint home loan?",
     answer:
-      "No. Combined income on NESTMENT is for planning clarity only. Banks and housing finance companies evaluate unrelated co-borrowers under their own RBI-compliant underwriting policies.",
+      "No. Combined income on DWELLORA is for planning clarity only. Banks and housing finance companies evaluate unrelated co-borrowers under their own RBI-compliant underwriting policies.",
   },
   {
     id: "faq-4",
     question: "How are ownership percentages legally established?",
     answer:
-      "NESTMENT's Ownership Share Calculator produces proposed financial allocations. Legally enforceable ownership is established only through a registered Sale Deed and an independent Co-Ownership Agreement (Tenancy in Common) reviewed by a qualified Indian property lawyer.",
+      "DWELLORA's Ownership Share Calculator produces proposed financial allocations. Legally enforceable ownership is established only through a registered Sale Deed and an independent Co-Ownership Agreement (Tenancy in Common) reviewed by a qualified Indian property lawyer.",
   },
   {
     id: "faq-5",
     question: "What happens if one co-buyer wants to exit later?",
     answer:
-      "Co-buyers can log and track exit intentions in the Exit Management module—such as transferring shares to an existing co-owner, finding a replacement co-owner, or pursuing a jointly agreed sale—subject to lender NOC, agreement terms, and legal registration. NESTMENT does not guarantee a buyer or resale.",
+      "Co-buyers can log and track exit intentions in the Exit Management module—such as transferring shares to an existing co-owner, finding a replacement co-owner, or pursuing a jointly agreed sale—subject to lender NOC, agreement terms, and legal registration. DWELLORA does not guarantee a buyer or resale.",
   },
 ];
 
@@ -136,7 +136,7 @@ function setDemoCookie(userId: string | null) {
   }
 }
 
-interface NestmentContextValue {
+interface DwelloraContextValue {
   isDemo: boolean;
   isLoading: boolean;
   state: DemoStoreState;
@@ -244,9 +244,9 @@ interface NestmentContextValue {
   resetDemoData: () => void;
 }
 
-const NestmentContext = createContext<NestmentContextValue | null>(null);
+const DwelloraContext = createContext<DwelloraContextValue | null>(null);
 
-export function NestmentProvider({ children }: { children: React.ReactNode }) {
+export function DwelloraProvider({ children }: { children: React.ReactNode }) {
   const demoMode = isDemoMode();
   const [state, setState] = useState<DemoStoreState>(createInitialDemoState);
   const [isLoading, setIsLoading] = useState(true);
@@ -464,7 +464,7 @@ export function NestmentProvider({ children }: { children: React.ReactNode }) {
             id: `notif-${Date.now()}`,
             user_id: newId,
             type: "system",
-            title: "Welcome to NESTMENT (Demo Mode)",
+            title: "Welcome to DWELLORA (Demo Mode)",
             body: "Complete your co-buyer onboarding profile to unlock personalized compatibility scores.",
             action_url: "/onboarding",
             is_read: false,
@@ -1114,7 +1114,7 @@ export function NestmentProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   return (
-    <NestmentContext.Provider
+    <DwelloraContext.Provider
       value={{
         isDemo: demoMode,
         isLoading,
@@ -1153,14 +1153,14 @@ export function NestmentProvider({ children }: { children: React.ReactNode }) {
       }}
     >
       {children}
-    </NestmentContext.Provider>
+    </DwelloraContext.Provider>
   );
 }
 
-export function useNestment() {
-  const ctx = useContext(NestmentContext);
+export function useDwellora() {
+  const ctx = useContext(DwelloraContext);
   if (!ctx) {
-    throw new Error("useNestment must be used inside NestmentProvider");
+    throw new Error("useDwellora must be used inside DwelloraProvider");
   }
   return ctx;
 }

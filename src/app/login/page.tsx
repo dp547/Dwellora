@@ -13,7 +13,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { loginSchema } from "@/lib/validators";
 import { isGoogleAuthEnabled } from "@/lib/supabase/config";
 import { createClient } from "@/lib/supabase/client";
@@ -23,7 +23,7 @@ type LoginFormValues = z.infer<typeof loginSchema>;
 
 export default function LoginPage() {
   const router = useRouter();
-  const { isDemo, loginWithEmailPassword, loginDemoUser } = useNestment();
+  const { isDemo, loginWithEmailPassword, loginDemoUser } = useDwellora();
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const googleEnabled = isGoogleAuthEnabled();
 
@@ -67,7 +67,7 @@ export default function LoginPage() {
       <main className="flex-1 mx-auto max-w-md w-full px-4 py-12 flex flex-col justify-center space-y-6">
         <Card className="border-white/10 bg-charcoal-900">
           <CardHeader className="space-y-1">
-            <CardTitle className="text-2xl">Welcome back to NESTMENT</CardTitle>
+            <CardTitle className="text-2xl">Welcome back to DWELLORA</CardTitle>
             <CardDescription>
               Sign in to manage your co-buying groups, matches, and calculators.
             </CardDescription>
@@ -85,7 +85,7 @@ export default function LoginPage() {
                 <Input
                   id="email"
                   type="email"
-                  placeholder="arjun.subramanian@demo.nestment.in"
+                  placeholder="arjun.subramanian@demo.dwellora.in"
                   {...register("email")}
                 />
                 {errors.email && (
@@ -194,7 +194,7 @@ export default function LoginPage() {
             )}
 
             <p className="text-center text-xs text-zinc-400">
-              New to NESTMENT?{" "}
+              New to DWELLORA?{" "}
               <Link href="/register" className="text-gold-400 font-semibold hover:underline">
                 Create your account
               </Link>

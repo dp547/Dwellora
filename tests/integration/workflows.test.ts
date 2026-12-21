@@ -6,7 +6,7 @@ let mockCookieUid: string | undefined = undefined;
 vi.mock("next/headers", () => ({
   cookies: async () => ({
     get: (name: string) =>
-      name === "nestment_demo_uid" && mockCookieUid
+      name === "dwellora_demo_uid" && mockCookieUid
         ? { value: mockCookieUid }
         : undefined,
     getAll: () => [],
@@ -19,7 +19,7 @@ import { POST as affordabilityPost } from "@/app/api/calculators/affordability/r
 import { GET as groupsGet, POST as groupsPost } from "@/app/api/groups/route";
 import { GET as adminAuditGet } from "@/app/api/admin/audit/route";
 
-describe("NESTMENT API Integration Workflows", () => {
+describe("DWELLORA API Integration Workflows", () => {
   beforeEach(() => {
     mockCookieUid = undefined;
   });

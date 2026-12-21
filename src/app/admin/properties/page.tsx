@@ -3,14 +3,14 @@
 import { AppShell } from "@/components/layout/app-shell";
 import { AdminGuard, AdminSubNav } from "@/components/admin/admin-nav";
 import { VerificationBadge } from "@/components/properties/property-card";
-import { useNestment } from "@/context/nestment-context";
+import { useDwellora } from "@/context/dwellora-context";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { formatINR } from "@/lib/currency";
 import type { VerificationStatus } from "@/types/database";
 
 export default function AdminPropertiesPage() {
-  const { state, adminVerifyProperty } = useNestment();
+  const { state, adminVerifyProperty } = useDwellora();
 
   return (
     <AppShell>
@@ -29,7 +29,7 @@ export default function AdminPropertiesPage() {
           <Card className="bg-charcoal-900 border-white/10">
             <CardHeader>
               <CardTitle className="text-base">
-                Chennai Listings ({state.properties.length})
+                Bengaluru, Mumbai, Pune & more Listings ({state.properties.length})
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-3">

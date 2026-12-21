@@ -1,4 +1,4 @@
--- NESTMENT PostgreSQL Schema (Supabase Compatible)
+-- DWELLORA PostgreSQL Schema (Supabase Compatible)
 -- Covers all 22 core tables with PKs, FKs, unique constraints, indexes, and updated_at triggers.
 
 CREATE EXTENSION IF NOT EXISTS "pgcrypto";
@@ -136,7 +136,7 @@ CREATE TABLE IF NOT EXISTS public.properties (
   location TEXT NOT NULL,
   locality TEXT NOT NULL,
   city TEXT NOT NULL DEFAULT 'Chennai',
-  state TEXT NOT NULL DEFAULT 'Tamil Nadu',
+  state TEXT NOT NULL DEFAULT 'India',
   price_inr BIGINT NOT NULL CHECK (price_inr > 0),
   property_type TEXT NOT NULL CHECK (property_type IN ('apartment', 'villa', 'independent_house', 'plot', 'penthouse')),
   bedrooms INTEGER NOT NULL DEFAULT 3 CHECK (bedrooms BETWEEN 0 AND 10),
